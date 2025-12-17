@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/LAB 1.iml" filepath="$PROJECT_DIR$/.idea/LAB 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Palindrome/Palindrome.iml" filepath="$PROJECT_DIR$/Palindrome/Palindrome.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudentInfo/StudentInfo.iml" filepath="$PROJECT_DIR$/StudentInfo/StudentInfo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/WeekDay/WeekDay.iml" filepath="$PROJECT_DIR$/WeekDay/WeekDay.iml" />
+      <module fileurl="file://$PROJECT_DIR$/grade-check/grade-check.iml" filepath="$PROJECT_DIR$/grade-check/grade-check.iml" />
+    </modules>
+  </component>
+</project>
